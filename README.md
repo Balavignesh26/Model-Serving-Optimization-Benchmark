@@ -10,3 +10,11 @@
 5. Quantized KV cache
 
 
+# prerequisites
+1. Knowledge of Transformers
+2. Prefill vs decode
+3. KV cache
+4. Inference metrices
+5. Prefix caching ideas
+6. Practical tools -> Hugging Face, llama..
+7. Benchmarking
