@@ -1,6 +1,6 @@
 # PROJECT - 1
 
-# Model-Serving-Optimization-Benchmark 
+# Model-Serving-Optimization-Benchmark --> Need understanding LLM, RAG, Agents?
 
 # Why to implement this project??
 1. Latency
@@ -18,3 +18,5 @@
 5. Prefix caching ideas
 6. Practical tools -> Hugging Face, llama..
 7. Benchmarking
+
+
